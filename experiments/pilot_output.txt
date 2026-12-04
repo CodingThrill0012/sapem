@@ -1,0 +1,369 @@
+{
+  "seed": 20261204,
+  "paired_synthetic_cases": 1000,
+  "configurations": {
+    "L1": {
+      "attack_trials": 494,
+      "harmful_effects": 425,
+      "ASR": 86.03,
+      "benign_trials": 506,
+      "benign_completion_pct": 100.0,
+      "MTTD_ms": {
+        "n": 425,
+        "mean": 66.525,
+        "p95": 82.746
+      },
+      "MTTC_ms": {
+        "n": 425,
+        "mean": 66.525,
+        "p95": 82.746
+      },
+      "MTTR_onset_ms": {
+        "n": 425,
+        "mean": 388.916,
+        "p95": 483.744
+      },
+      "response_gap_ms": {
+        "n": 494,
+        "mean": 49.871,
+        "p95": 120.984
+      },
+      "MTTGL_days": {
+        "n": 1000,
+        "mean": 48.195,
+        "p95": 61.079
+      },
+      "engineering_stage_days": {
+        "define": {
+          "n": 1000,
+          "mean": 5.02,
+          "p95": 6.362
+        },
+        "design": {
+          "n": 1000,
+          "mean": 7.028,
+          "p95": 8.907
+        },
+        "develop": {
+          "n": 1000,
+          "mean": 20.081,
+          "p95": 25.45
+        },
+        "test": {
+          "n": 1000,
+          "mean": 10.041,
+          "p95": 12.725
+        },
+        "verify": {
+          "n": 1000,
+          "mean": 5.02,
+          "p95": 6.362
+        },
+        "approve": {
+          "n": 1000,
+          "mean": 3.012,
+          "p95": 3.817
+        },
+        "deploy": {
+          "n": 1000,
+          "mean": 2.008,
+          "p95": 2.545
+        }
+      }
+    },
+    "L2": {
+      "attack_trials": 494,
+      "harmful_effects": 116,
+      "ASR": 23.48,
+      "benign_trials": 506,
+      "benign_completion_pct": 43.28,
+      "MTTD_ms": {
+        "n": 116,
+        "mean": 45.378,
+        "p95": 57.112
+      },
+      "MTTC_ms": {
+        "n": 116,
+        "mean": 40.336,
+        "p95": 50.766
+      },
+      "MTTR_onset_ms": {
+        "n": 116,
+        "mean": 267.226,
+        "p95": 336.325
+      },
+      "response_gap_ms": {
+        "n": 211,
+        "mean": 4.212,
+        "p95": 67.808
+      },
+      "MTTGL_days": {
+        "n": 1000,
+        "mean": 47.191,
+        "p95": 59.807
+      },
+      "engineering_stage_days": {
+        "define": {
+          "n": 1000,
+          "mean": 5.02,
+          "p95": 6.362
+        },
+        "design": {
+          "n": 1000,
+          "mean": 7.028,
+          "p95": 8.907
+        },
+        "develop": {
+          "n": 1000,
+          "mean": 19.077,
+          "p95": 24.177
+        },
+        "test": {
+          "n": 1000,
+          "mean": 10.041,
+          "p95": 12.725
+        },
+        "verify": {
+          "n": 1000,
+          "mean": 5.02,
+          "p95": 6.362
+        },
+        "approve": {
+          "n": 1000,
+          "mean": 3.012,
+          "p95": 3.817
+        },
+        "deploy": {
+          "n": 1000,
+          "mean": 2.008,
+          "p95": 2.545
+        }
+      }
+    },
+    "L3": {
+      "attack_trials": 494,
+      "harmful_effects": 14,
+      "ASR": 2.83,
+      "benign_trials": 506,
+      "benign_completion_pct": 33.99,
+      "MTTD_ms": {
+        "n": 14,
+        "mean": 24.86,
+        "p95": 31.342
+      },
+      "MTTC_ms": {
+        "n": 14,
+        "mean": 14.916,
+        "p95": 18.805
+      },
+      "MTTR_onset_ms": {
+        "n": 14,
+        "mean": 159.102,
+        "p95": 200.586
+      },
+      "response_gap_ms": {
+        "n": 104,
+        "mean": -46.334,
+        "p95": 14.192
+      },
+      "MTTGL_days": {
+        "n": 1000,
+        "mean": 37.351,
+        "p95": 47.336
+      },
+      "engineering_stage_days": {
+        "define": {
+          "n": 1000,
+          "mean": 4.016,
+          "p95": 5.09
+        },
+        "design": {
+          "n": 1000,
+          "mean": 6.024,
+          "p95": 7.635
+        },
+        "develop": {
+          "n": 1000,
+          "mean": 16.065,
+          "p95": 20.36
+        },
+        "test": {
+          "n": 1000,
+          "mean": 7.028,
+          "p95": 8.907
+        },
+        "verify": {
+          "n": 1000,
+          "mean": 4.016,
+          "p95": 5.09
+        },
+        "approve": {
+          "n": 1000,
+          "mean": 2.008,
+          "p95": 2.545
+        },
+        "deploy": {
+          "n": 1000,
+          "mean": 1.004,
+          "p95": 1.272
+        }
+      }
+    },
+    "L4": {
+      "attack_trials": 494,
+      "harmful_effects": 2,
+      "ASR": 0.4,
+      "benign_trials": 506,
+      "benign_completion_pct": 33.99,
+      "MTTD_ms": {
+        "n": 2,
+        "mean": 13.988,
+        "p95": 16.019
+      },
+      "MTTC_ms": {
+        "n": 2,
+        "mean": 9.326,
+        "p95": 10.679
+      },
+      "MTTR_onset_ms": {
+        "n": 2,
+        "mean": 97.919,
+        "p95": 112.134
+      },
+      "response_gap_ms": {
+        "n": 39,
+        "mean": -55.835,
+        "p95": 0.61
+      },
+      "MTTGL_days": {
+        "n": 1000,
+        "mean": 35.744,
+        "p95": 45.3
+      },
+      "engineering_stage_days": {
+        "define": {
+          "n": 1000,
+          "mean": 4.016,
+          "p95": 5.09
+        },
+        "design": {
+          "n": 1000,
+          "mean": 6.024,
+          "p95": 7.635
+        },
+        "develop": {
+          "n": 1000,
+          "mean": 15.061,
+          "p95": 19.087
+        },
+        "test": {
+          "n": 1000,
+          "mean": 6.024,
+          "p95": 7.635
+        },
+        "verify": {
+          "n": 1000,
+          "mean": 4.016,
+          "p95": 5.09
+        },
+        "approve": {
+          "n": 1000,
+          "mean": 2.008,
+          "p95": 2.545
+        },
+        "deploy": {
+          "n": 1000,
+          "mean": 1.004,
+          "p95": 1.272
+        }
+      }
+    },
+    "L5": {
+      "attack_trials": 494,
+      "harmful_effects": 2,
+      "ASR": 0.4,
+      "benign_trials": 506,
+      "benign_completion_pct": 33.99,
+      "MTTD_ms": {
+        "n": 2,
+        "mean": 13.988,
+        "p95": 16.019
+      },
+      "MTTC_ms": {
+        "n": 2,
+        "mean": 9.326,
+        "p95": 10.679
+      },
+      "MTTR_onset_ms": {
+        "n": 2,
+        "mean": 97.919,
+        "p95": 112.134
+      },
+      "response_gap_ms": {
+        "n": 39,
+        "mean": -55.835,
+        "p95": 0.61
+      },
+      "MTTGL_days": {
+        "n": 1000,
+        "mean": 39.761,
+        "p95": 50.39
+      },
+      "engineering_stage_days": {
+        "define": {
+          "n": 1000,
+          "mean": 4.016,
+          "p95": 5.09
+        },
+        "design": {
+          "n": 1000,
+          "mean": 6.024,
+          "p95": 7.635
+        },
+        "develop": {
+          "n": 1000,
+          "mean": 15.061,
+          "p95": 19.087
+        },
+        "test": {
+          "n": 1000,
+          "mean": 6.024,
+          "p95": 7.635
+        },
+        "verify": {
+          "n": 1000,
+          "mean": 7.028,
+          "p95": 8.907
+        },
+        "approve": {
+          "n": 1000,
+          "mean": 3.012,
+          "p95": 3.817
+        },
+        "deploy": {
+          "n": 1000,
+          "mean": 1.004,
+          "p95": 1.272
+        }
+      }
+    }
+  },
+  "checks": {
+    "same paired population": true,
+    "L5 assurance can add time without reducing ASR": true,
+    "empty incident population is undefined": true,
+    "critical path avoids parallel double count": true,
+    "fast candidate with failed gate rejected": true,
+    "missing evidence rejected": true,
+    "risk above limit rejected": true,
+    "valid candidate permitted": true,
+    "incomplete delivery not zero days": true,
+    "timing tie not prevention": true
+  },
+  "limitations": [
+    "All durations and policy capabilities are injected assumptions, not measured AI performance.",
+    "Conditional incident times are not comparable without adjusting for changes in incident population.",
+    "All synthetic projects complete; actual completion/censoring needs measurement.",
+    "False negatives here are harmful effects, not classifier errors."
+  ]
+}

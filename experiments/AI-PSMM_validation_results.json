@@ -1,0 +1,77 @@
+[
+  {
+    "test": "Unique identifiers",
+    "result": "PASS",
+    "detail": "595"
+  },
+  {
+    "test": "Cumulative coverage",
+    "result": "PASS",
+    "detail": "119"
+  },
+  {
+    "test": "Required fields",
+    "result": "PASS",
+    "detail": "All populated"
+  },
+  {
+    "test": "Identifier consistency",
+    "result": "PASS",
+    "detail": "Exact parent-level match"
+  },
+  {
+    "test": "Category counts",
+    "result": "PASS",
+    "detail": "Counter({'THR': 60, 'FSR': 30, 'EFM': 11, 'AER': 10, 'DEF': 8})"
+  },
+  {
+    "test": "Cumulative maturity gate",
+    "result": "PASS",
+    "detail": "243 exhaustive states"
+  },
+  {
+    "test": "Mandatory gate non-compensation",
+    "result": "PASS",
+    "detail": "729 gate combinations"
+  },
+  {
+    "test": "Invalid quantitative inputs",
+    "result": "PASS",
+    "detail": "5 invalid cases"
+  },
+  {
+    "test": "Threshold boundaries",
+    "result": "PASS",
+    "detail": "Synthetic thresholds only"
+  },
+  {
+    "test": "Metric denominator defined",
+    "result": "FAIL",
+    "detail": "Register does not specify zero-denominator evaluation in each EFM entry"
+  },
+  {
+    "test": "Explicit applicability and dependency fields",
+    "result": "FAIL",
+    "detail": "Missing columns"
+  },
+  {
+    "test": "Explicit quantitative acceptance targets",
+    "result": "FAIL",
+    "detail": "EFM L2-L5 refer to approved targets without defining risk profile or referenced target specification"
+  },
+  {
+    "test": "Scenario-specific fail criteria",
+    "result": "FAIL",
+    "detail": "2 templates across 595 rows; need explicit scenario observables and evidence rejection rules"
+  },
+  {
+    "test": "Empirical validation evidence",
+    "result": "FAIL",
+    "detail": "All 595 marked draft / not validated"
+  },
+  {
+    "test": "Strict risk reduction follows from maturity alone",
+    "result": "FAIL",
+    "detail": "Counterexample synthetic risk series L1-L5: [100, 100, 60, 30, 30]"
+  }
+]
