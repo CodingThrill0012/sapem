@@ -40,4 +40,12 @@ The script uses a fixed seed (20261204) and writes `SAPEM_pilot_results.json` to
 - The comparison with existing work is preliminary, not a formal novelty search or clause-level crosswalk.
 - `docs/SAPEM.md` says to run the scripts from one directory and names its files differently (README.md, and the CSV beside it). In this repository the scripts are in `experiments/` and the register is in `ai-psmm/`.
 
-No licence has been chosen. All rights reserved until one is added.
+## Licence
+
+- Code (`experiments/*.py`): Apache License 2.0, see `LICENSE`.
+- Documents, register and report: CC BY 4.0, see `LICENSE-docs.md`.
+- Copyright 2026 Divyendu Bhatt. The names "SAPEM" and "AI-PSMM" identify this research; see `NOTICE`.
+
+## How to cite
+
+Divyendu Bhatt. *SAPEM: Secure AI Platform Engineering Methodology* (independent research proposal), 4 December 2026. GitHub: CodingThrill0012/sapem.
