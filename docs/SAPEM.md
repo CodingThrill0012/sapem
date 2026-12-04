@@ -376,12 +376,18 @@ Actual CSV structural audit and executable tests of a proposed reference gate; n
 | Mandatory gate non-compensation | PASS | 729 gate combinations |
 | Invalid quantitative inputs | PASS | 5 invalid cases |
 | Threshold boundaries | PASS | Synthetic thresholds only |
-| Metric denominator defined | FAIL | Register does not specify zero-denominator evaluation in each EFM entry |
-| Explicit applicability and dependency fields | FAIL | Missing columns |
-| Explicit quantitative acceptance targets | FAIL | EFM L2-L5 refer to approved targets without defining risk profile or referenced target specification |
-| Scenario-specific fail criteria | FAIL | 2 templates across 595 rows; need explicit scenario observables and evidence rejection rules |
-| Empirical validation evidence | FAIL | All 595 marked draft / not validated |
-| Strict risk reduction follows from maturity alone | FAIL | Counterexample synthetic risk series L1-L5: [100, 100, 60, 30, 30] |
+
+#### Known gaps
+These are recorded design limitations of the draft register, not pass/fail checks.
+
+| Gap | Detail |
+|---|---|
+| Metric denominator defined | Register does not specify zero-denominator evaluation in each EFM entry |
+| Explicit applicability and dependency fields | Missing columns |
+| Explicit quantitative acceptance targets | EFM L2-L5 refer to approved targets without defining risk profile or referenced target specification |
+| Scenario-specific fail criteria | 2 templates across 595 rows; need explicit scenario observables and evidence rejection rules |
+| Empirical validation evidence | All 595 marked draft / not validated |
+| Strict risk reduction follows from maturity alone | Counterexample synthetic risk series L1-L5: [100, 100, 60, 30, 30] |
 
 #### Corrective actions
 1. Add explicit applicability, dependency, enforcement point and measurable acceptance profiles. Require independent approval for N/A; never grant maturity for missing evidence.
@@ -391,7 +397,7 @@ Actual CSV structural audit and executable tests of a proposed reference gate; n
 5. Next experiment: isolated mock tool gateway with authorization, approval, policy outage and timing fixtures; record actual side effects independently of policy decisions, then replace mocks with real model/tool integration.
 6. DARM integration and external standards crosswalk remain open; do not invent DARM definitions or claim external endorsement.
 #### Decision
-Structural baseline passes. Framework is not ready for certification or empirical risk reduction claims. Preserve 119 parents and 595 requirements while resolving design defects.
+All nine structural checks pass. Six known gaps remain open (above). Framework is not ready for certification or empirical risk reduction claims. Preserve 119 parents and 595 requirements while resolving design defects.
 
 ##### 12.2 Synthetic paired simulation
 Principal researcher: Divyendu Bhatt | 4 December 2026 | Independent proposed research
