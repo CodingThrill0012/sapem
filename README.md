@@ -13,7 +13,7 @@ SAPEM is a proposed vendor-neutral engineering methodology for designing, buildi
 | Path | What it is |
 |---|---|
 | `docs/SAPEM.md` | The full methodology: lifecycle and gates, eight-layer reference architecture, atomic execution contract, proof obligations, AI-PSMM maturity specification, measurement (ESPM), threat registers and validation programme |
-| `docs/validation-01.md` | Validation iteration 01: structural audit of the 595-entry register and reference gate tests (9 pass, 6 fail; the failures are recorded corrective actions) |
+| `docs/validation-01.md` | Validation iteration 01: structural audit of the 595-entry register and reference gate tests (9 structural checks pass; 6 known gaps recorded with corrective actions) |
 | `docs/validation-02.md` | Validation iteration 02: engineering and security performance pilot |
 | `experiments/sapem_pilot.py` | Synthetic paired experiment, Python standard library only, fixed seed |
 | `experiments/SAPEM_pilot_results.json` | Output of the pilot |
